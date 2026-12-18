@@ -1,9 +1,9 @@
 
 # HackerRank Solutions
 
-My solutions to HackerRank challenges, created as practice while learning and improving problem solving skills.
+My solutions to HackerRank challenges, created as practice while learning and improving problem-solving skills.
 
-## Language:
+## Language
 Python 3
 
 
@@ -12,12 +12,13 @@ Python 3
 hackerrank-solutions/
 ├── algorithms/
 │   ├── warmup/
-│   ├── implementation/
+│   ├── implementation/      # planned
 │   └── ...
-└── python/
+└── python/                  # planned
     ├── introduction/
     ├── basic_data_types/
     └── ...
+```
 
 ## Solutions
 
